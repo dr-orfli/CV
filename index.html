@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Orfli |  Executive Profile</title>
+  <meta name="description" content="Executive profile of Mohammed Orfli, a senior banking strategy and operations executive with 27+ years in banking transformation, operations excellence, governance, automation, and strategic delivery." />
+  <style>
+    :root{
+      --bg:#0b1020;
+      --bg-soft:#11182d;
+      --card:#121a31;
+      --card-2:#182344;
+      --line:rgba(255,255,255,.10);
+      --text:#f4f7ff;
+      --muted:#b9c3dd;
+      --blue:#6aa4ff;
+      --blue-2:#2e67ff;
+      --gold:#f0c36a;
+      --green:#39d98a;
+      --shadow:0 20px 60px rgba(0,0,0,.35);
+      --radius:22px;
+      --max:1280px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter, "Segoe UI", Arial, sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(46,103,255,.22), transparent 22%),
+        radial-gradient(circle at top left, rgba(240,195,106,.12), transparent 18%),
+        linear-gradient(180deg, #07101e 0%, #0b1020 38%, #0d1326 100%);
+      color:var(--text);
+      line-height:1.6;
+      overflow-x:hidden;
+    }
+
+    a{color:var(--blue); text-decoration:none}
+    a:hover{opacity:.92}
+    img{max-width:100%}
+
+    .container{
+      width:min(94%, var(--max));
+      margin:auto;
+    }
+
+    .nav{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      backdrop-filter:blur(14px);
+      background:rgba(7,12,24,.72);
+      border-bottom:1px solid var(--line);
+    }
+
+    .nav-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      padding:14px 0;
+    }
+
+    .brand{
+      display:flex;
+      flex-direction:column;
+      gap:3px;
+    }
+
+    .brand strong{
+      font-size:1rem;
+      letter-spacing:.08em;
+    }
+
+    .brand span{
+      color:var(--muted);
+      font-size:.86rem;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+
+    .nav-links a{
+      padding:10px 14px;
+      border:1px solid var(--line);
+      border-radius:999px;
+      color:var(--text);
+      font-size:.92rem;
+      transition:.25s ease;
+    }
+
+    .nav-links a:hover{
+      background:rgba(255,255,255,.06);
+      transform:translateY(-1px);
+    }
+
+    .hero{
+      position:relative;
+      padding:78px 0 34px;
+    }
+
+    .grid-hero{
+      display:grid;
+      grid-template-columns:1.35fr .9fr;
+      gap:26px;
+      align-items:stretch;
+    }
+
+    .hero-left,
+    .hero-right,
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+    }
+
+    .hero-left{
+      padding:34px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero-left::before{
+      content:"";
+      position:absolute;
+      right:-80px;
+      top:-60px;
+      width:240px;
+      height:240px;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(106,164,255,.28), transparent 62%);
+      pointer-events:none;
+    }
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:8px 14px;
+      border-radius:999px;
+      background:rgba(240,195,106,.11);
+      color:var(--gold);
+      border:1px solid rgba(240,195,106,.2);
+      font-weight:700;
+      letter-spacing:.04em;
+      font-size:.83rem;
+      text-transform:uppercase;
+    }
+
+    .hero h1{
+      margin:18px 0 10px;
+      font-size:clamp(2.2rem, 5vw, 4rem);
+      line-height:1.06;
+      letter-spacing:-.03em;
+    }
+
+    .hero .headline{
+      margin:0 0 20px;
+      font-size:clamp(1.06rem, 2vw, 1.3rem);
+      color:#dbe5ff;
+      max-width:920px;
+      font-weight:600;
+    }
+
+    .hook{
+      font-size:1.02rem;
+      color:var(--muted);
+      max-width:900px;
+      margin-bottom:22px;
+    }
+
+    .cta-row{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top:20px;
+    }
+
+    .btn,
+    .btn-link{
+      appearance:none;
+      border:none;
+      border-radius:14px;
+      padding:14px 18px;
+      font-weight:700;
+      cursor:pointer;
+      transition:.25s ease;
+      font-size:.96rem;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      text-decoration:none;
+    }
+
+    .btn-primary{
+      color:white;
+      background:linear-gradient(135deg, var(--blue), var(--blue-2));
+      box-shadow:0 12px 30px rgba(46,103,255,.35);
+    }
+
+    .btn-secondary{
+      color:var(--text);
+      background:rgba(255,255,255,.05);
+      border:1px solid var(--line);
+    }
+
+    .btn-link:hover,
+    .btn:hover{
+      transform:translateY(-2px);
+    }
+
+    .hero-right{
+      padding:24px;
+      display:flex;
+      flex-direction:column;
+      gap:16px;
+      justify-content:space-between;
+    }
+
+    .contact-block h3,
+    .mini-section h3{
+      margin:0 0 12px;
+      font-size:1rem;
+      color:#edf3ff;
+    }
+
+    .contact-grid{
+      display:grid;
+      gap:10px;
+    }
+
+    .contact-item{
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:14px;
+    }
+
+    .contact-item .label{
+      display:block;
+      font-size:.76rem;
+      text-transform:uppercase;
+      letter-spacing:.08em;
+      color:var(--muted);
+      margin-bottom:4px;
+    }
+
+    .contact-item .value{
+      font-size:.98rem;
+      font-weight:600;
+      word-break:break-word;
+    }
+
+    .executive-badge{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:12px;
+    }
+
+    .badge-box{
+      padding:16px;
+      border:1px solid var(--line);
+      border-radius:18px;
+      background:linear-gradient(180deg, rgba(57,217,138,.08), rgba(57,217,138,.03));
+    }
+
+    .badge-box strong{
+      display:block;
+      font-size:1.55rem;
+      margin-bottom:2px;
+    }
+
+    .badge-box span{
+      color:var(--muted);
+      font-size:.92rem;
+    }
+
+    section{
+      padding:16px 0 6px;
+    }
+
+    .section-title{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+      margin-bottom:18px;
+    }
+
+    .section-title h2{
+      margin:0;
+      font-size:clamp(1.35rem, 2vw, 1.9rem);
+      letter-spacing:-.02em;
+    }
+
+    .section-title p{
+      margin:0;
+      color:var(--muted);
+      max-width:760px;
+    }
+
+    .stats{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:16px;
+      margin-top:12px;
+    }
+
+    .stat{
+      padding:22px 18px;
+      border-radius:20px;
+      background:linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.02));
+      border:1px solid var(--line);
+      box-shadow:var(--shadow);
+    }
+
+    .stat .number{
+      font-size:2rem;
+      font-weight:800;
+      line-height:1;
+      margin-bottom:8px;
+      color:#fff;
+    }
+
+    .stat .label{
+      color:var(--muted);
+      font-size:.94rem;
+    }
+
+    .summary-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+    }
+
+    .card{
+      padding:24px;
+    }
+
+    .card h3{
+      margin:0 0 14px;
+      font-size:1.1rem;
+    }
+
+    .lead{
+      color:var(--muted);
+      margin-top:0;
+    }
+
+    ul.clean{
+      margin:0;
+      padding:0;
+      list-style:none;
+      display:grid;
+      gap:12px;
+    }
+
+    ul.clean li{
+      position:relative;
+      padding-left:22px;
+      color:#e8eeff;
+    }
+
+    ul.clean li::before{
+      content:"";
+      position:absolute;
+      left:0;
+      top:.65em;
+      width:10px;
+      height:10px;
+      border-radius:50%;
+      background:linear-gradient(135deg, var(--gold), #ffd99b);
+      box-shadow:0 0 0 5px rgba(240,195,106,.08);
+    }
+
+    .competencies{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+    }
+
+    .chip{
+      padding:10px 14px;
+      border-radius:999px;
+      background:rgba(106,164,255,.10);
+      color:#e9f1ff;
+      border:1px solid rgba(106,164,255,.18);
+      font-size:.92rem;
+      font-weight:600;
+    }
+
+    .timeline{
+      display:grid;
+      gap:18px;
+    }
+
+    .job{
+      padding:24px;
+      border-radius:24px;
+      border:1px solid var(--line);
+      background:linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.018));
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .job::after{
+      content:"";
+      position:absolute;
+      left:0;
+      top:0;
+      width:5px;
+      height:100%;
+      background:linear-gradient(180deg, var(--gold), var(--blue));
+    }
+
+    .job-head{
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:10px;
+      flex-wrap:wrap;
+    }
+
+    .job h3{
+      margin:0;
+      font-size:1.22rem;
+      letter-spacing:-.01em;
+    }
+
+    .company{
+      color:#dce6ff;
+      font-weight:700;
+      margin-top:6px;
+    }
+
+    .date{
+      white-space:nowrap;
+      padding:8px 12px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.04);
+      color:var(--muted);
+      font-weight:700;
+      font-size:.9rem;
+    }
+
+    .job .context{
+      color:var(--gold);
+      font-weight:700;
+      margin:10px 0 14px;
+      font-size:.95rem;
+    }
+
+    .achievement-list{
+      display:grid;
+      gap:10px;
+      margin:0;
+      padding:0;
+      list-style:none;
+    }
+
+    .achievement-list li{
+      color:#eaf0ff;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.05);
+      border-radius:14px;
+      padding:12px 14px;
+    }
+
+    .triple{
+      display:grid;
+      grid-template-columns:1fr 1fr 1fr;
+      gap:18px;
+    }
+
+    .footer-cta{
+      margin:34px 0 50px;
+      padding:28px;
+      border-radius:28px;
+      border:1px solid var(--line);
+      background:
+        radial-gradient(circle at top right, rgba(240,195,106,.14), transparent 24%),
+        linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      box-shadow:var(--shadow);
+    }
+
+    .footer-cta h2{
+      margin:0 0 10px;
+      font-size:clamp(1.5rem, 2.2vw, 2.3rem);
+    }
+
+    .footer-cta p{
+      margin:0 0 18px;
+      color:var(--muted);
+      max-width:950px;
+    }
+
+    .footer-buttons{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+    }
+
+    .network-link{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:14px 18px;
+      border-radius:16px;
+      border:1px solid rgba(240,195,106,.28);
+      background:rgba(240,195,106,.08);
+      color:#fff1d3;
+      font-weight:700;
+      word-break:break-all;
+    }
+
+    .note{
+      margin-top:14px;
+      color:#9fadcf;
+      font-size:.92rem;
+    }
+
+    .reveal{
+      opacity:0;
+      transform:translateY(24px);
+      transition:opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.visible{
+      opacity:1;
+      transform:none;
+    }
+
+    .top-button{
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      width:50px;
+      height:50px;
+      border:none;
+      border-radius:50%;
+      background:linear-gradient(135deg, var(--gold), #d8a040);
+      color:#1b1b1b;
+      font-size:1.2rem;
+      font-weight:900;
+      cursor:pointer;
+      box-shadow:0 14px 30px rgba(0,0,0,.35);
+      opacity:0;
+      pointer-events:none;
+      transition:.25s ease;
+      z-index:1000;
+    }
+
+    .top-button.show{
+      opacity:1;
+      pointer-events:auto;
+    }
+
+    @media (max-width:1100px){
+      .grid-hero,
+      .summary-grid,
+      .triple{
+        grid-template-columns:1fr;
+      }
+      .stats{
+        grid-template-columns:repeat(2,1fr);
+      }
+    }
+
+    @media (max-width:720px){
+      .nav-inner{
+        flex-direction:column;
+        align-items:flex-start;
+      }
+      .stats{
+        grid-template-columns:1fr;
+      }
+      .executive-badge{
+        grid-template-columns:1fr 1fr;
+      }
+      .hero-left,.hero-right,.card,.job,.footer-cta{
+        padding:20px;
+      }
+      .cta-row,.footer-buttons,.nav-links{
+        gap:10px;
+      }
+      .btn,.btn-link,.nav-links a{
+        width:100%;
+        text-align:center;
+      }
+      .executive-badge{
+        grid-template-columns:1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <strong id="brandName">MOHAMMED ORFLI</strong>
+        <span id="brandTitle">Executive Banking Strategy & Operations Profile</span>
+      </div>
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#experience">Experience</a>
+        <a href="#value">Executive Value</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container grid-hero">
+      <div class="hero-left reveal">
+        <div class="eyebrow">Executive Candidate</div>
+        <h1 id="heroName">Mohammed Orfli</h1>
+        <p class="headline" id="heroHeadline"></p>
+        <p class="hook" id="heroHook"></p>
+
+        <div class="cta-row">
+          <button class="btn btn-primary" onclick="document.getElementById('experience').scrollIntoView()">Explore Executive Experience</button>
+          <button class="btn btn-secondary" onclick="copyProfileLink()">Copy Profile Link</button>
+          <a class="btn btn-secondary" href="https://drive.google.com/file/d/1EnaZVlYSauPFaKvnByoH3vCTahWhHVFj/view?usp=sharing" target="_blank" rel="noopener">Read Details</a>
+        </div>
+      </div>
+
+      <aside class="hero-right reveal">
+        <div class="contact-block">
+          <h3>Executive Profile Snapshot</h3>
+          <div class="contact-grid">
+            <div class="contact-item">
+              <span class="label">Location</span>
+              <span class="value" id="location"></span>
+            </div>
+            <div class="contact-item">
+              <span class="label">Phone</span>
+              <span class="value" id="phone"></span>
+            </div>
+            <div class="contact-item">
+              <span class="label">Email</span>
+              <span class="value" id="email"></span>
+            </div>
+            <div class="contact-item">
+              <span class="label">LinkedIn</span>
+              <span class="value"><a id="linkedin" target="_blank" rel="noopener">Open Profile</a></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mini-section">
+          <h3>Why keep reading?</h3>
+          <div class="executive-badge">
+            <div class="badge-box">
+              <strong id="yearsExperience"></strong>
+              <span>Years of leadership across banking, quality, governance, and transformation</span>
+            </div>
+            <div class="badge-box">
+              <strong>Executive</strong>
+              <span>Profile positioned for executive progression and strategic portfolio accountability</span>
+            </div>
+            <div class="badge-box">
+              <strong>SNB Strategy</strong>
+              <span>Current contribution aligned to enterprise direction through Itqan at end of 2025</span>
+            </div>
+            <div class="badge-box">
+              <strong>RPA + BI</strong>
+              <span>Automation, controls, recovery performance, and operational visibility mindset</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="overview" class="reveal">
+      <div class="section-title">
+        <div>
+          <h2>Executive Overview</h2>
+          <p>This profile is intentionally structured to make decision-makers pause, continue reading, and quickly understand executive scale, strategic readiness, and depth of delivery.</p>
+        </div>
+      </div>
+
+      <div class="stats" id="statsContainer"></div>
+    </section>
+
+    <section class="reveal">
+      <div class="summary-grid">
+        <div class="card">
+          <h3>Profile Summary</h3>
+          <p class="lead" id="summaryText"></p>
+          <ul class="clean" id="profileSummary"></ul>
+        </div>
+
+        <div class="card">
+          <h3>Core Competencies</h3>
+          <p class="lead">Built for senior stakeholders who want strategy, control, execution, and transformation in one profile.</p>
+          <div class="competencies" id="competencies"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="reveal">
+      <div class="section-title">
+        <div>
+          <h2>Professional Experience</h2>
+          <p>From branch sales and auditing to operational leadership, transformation delivery, governance, RPA, BI, quality, and strategic execution inside major Saudi banking environments.</p>
+        </div>
+      </div>
+      <div class="timeline" id="experienceTimeline"></div>
+    </section>
+
+    <section id="value" class="reveal">
+      <div class="section-title">
+        <div>
+          <h2>Executive Value for a Executive Opportunity</h2>
+          <p>What makes this profile compelling is not only longevity, but the ability to connect operating reality with strategic priorities, governance expectations, recovery performance, automation, and people leadership.</p>
+        </div>
+      </div>
+
+      <div class="triple">
+        <div class="card">
+          <h3>Strategic Relevance</h3>
+          <ul class="clean">
+            <li>Translates enterprise strategy into operating structure, controls, dashboards, and measurable delivery.</li>
+            <li>Comfortable across banking operations, collections, clearance, inquiry quality, and quality assurance domains.</li>
+            <li>Understands executive reporting expectations and how to surface performance issues before they escalate.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Transformation Strength</h3>
+          <ul class="clean">
+            <li>Hands-on with Power BI, RPA, MIS reporting, and process redesign for efficiency and control.</li>
+            <li>Able to bridge business, operations, governance, and technology without losing execution speed.</li>
+            <li>Experienced in environments where operational precision and regulatory alignment matter daily.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Leadership Signal</h3>
+          <ul class="clean">
+            <li>Built credibility across quality, risk, operations, audit, and project governance functions.</li>
+            <li>Profile demonstrates sustained progression, resilience, and cross-functional influence.</li>
+            <li>Well suited for decision-makers seeking maturity, discipline, and enterprise execution strength.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="reveal">
+      <div class="section-title">
+        <div>
+          <h2>Education, Certifications & Technical Depth</h2>
+          <p>The supporting foundation behind the executive narrative.</p>
+        </div>
+      </div>
+
+      <div class="triple">
+        <div class="card">
+          <h3>Education</h3>
+          <ul class="clean" id="educationList"></ul>
+        </div>
+
+        <div class="card">
+          <h3>Certifications</h3>
+          <ul class="clean" id="certificationsList"></ul>
+        </div>
+
+        <div class="card">
+          <h3>Technical Skills</h3>
+          <ul class="clean" id="technicalSkillsList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <div class="footer-cta">
+        <h2>Interested in discussing a executive opportunity?</h2>
+        <p>
+          This profile is designed for leaders who value operational depth, governance discipline, transformation mindset,
+          and measurable business impact.
+        </p>
+
+        <div class="footer-buttons">
+          <a class="network-link" id="networkLinkAnchor" href="https://drive.google.com/file/d/1EnaZVlYSauPFaKvnByoH3vCTahWhHVFj/view?usp=sharing" target="_blank" rel="noopener">
+            📄 View / Download CV
+          </a>
+          <button class="btn btn-primary" onclick="copyProfileLink()">Copy Profile Link</button>
+          <a class="btn-link btn-secondary" href="https://drive.google.com/file/d/1EnaZVlYSauPFaKvnByoH3vCTahWhHVFj/view?usp=sharing" target="_blank" rel="noopener">
+            Print / Save PDF
+          </a>
+        </div>
+
+        <div class="note">
+          This profile is now configured for public external access and can be shared safely on websites, QR codes, LinkedIn, email, and WhatsApp.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="top-button" id="topBtn" title="Back to top">↑</button>
+
+  <script>
+    const profileData = {
+      personal: {
+        name: "MOHAMMED ORFLI",
+        displayName: "Mohammed Orfli",
+        title: "Senior Banking Strategy & Operations",
+        targetGrade: "Executive",
+        yearsExperience: "27+",
+        location: "Jeddah, Saudi Arabia",
+        phone: "+966 560091811",
+        email: "mohammed.orfli@alahli.com",
+        linkedin: "https://linkedin.com/in/mohammed-orfli",
+        profileLinkRaw: "https://drorfli.github.io/CV",
+        profileLinkHref: "https://drorfli.github.io/CV"
+      },
+
+      hero: {
+        headline:
+          "27+ years of leadership across banking operations, quality, governance, automation, strategic projects, and business transformation inside major Saudi banking environments.",
+        hook:
+          "A profile built for executives who do not stop at titles. This is the kind of career path that shows operational grounding, strategic progression, risk awareness, and proven ability to move from branch-level realities to enterprise-level transformation, governance, and performance leadership."
+      },
+
+      overviewStats: [
+        { number: "27+", label: "Years of cumulative experience" },
+        { number: "7", label: "Major career stages across banking, audit, HR, retail, corporate, quality, projects, and operations" },
+        { number: "2025 – Present", label: "Current role alignment shifted under Itqan in support of SNB strategy" },
+        { number: "Executive", label: "Target executive positioning" }
+      ],
+
+      summaryText:
+        "Highly effective senior executive with deep experience in banking transformation, strategic operations, governance, quality, risk control, recovery performance, and innovation delivery. Demonstrated strength in leading automation initiatives, improving operating controls, supporting business strategy, and aligning frontline execution with regulatory and executive expectations.",
+
+      profileSummary: [
+        "Specialist in retail collection innovation, automation, strategic operations, and governance.",
+        "Strong track record in Workflow, RPA, BI, dashboarding, control enhancement, and operational efficiency.",
+        "Deep banking background spanning Islamic banking, trade finance, quality assurance, compliance, and operational risk.",
+        "Executive progression shaped by hands-on delivery, cross-functional credibility, and enterprise-wide business understanding.",
+        "Current role context updated to reflect alignment under Itqan, following SNB strategic direction at the end of 2025."
+      ],
+
+      competencies: [
+        "Banking Operations",
+        "Strategic Projects",
+        "Operational Excellence",
+        "Quality & Compliance",
+        "Risk Control",
+        "Digital Transformation",
+        "Workflow, RPA & Power BI Automation",
+        "Islamic Finance",
+        "Collections Support",
+        "Investigation & Inquiry Quality",
+        "Clearance Operations",
+        "Financial Auditing",
+        "Business Intelligence",
+        "Portfolio Governance",
+        "Cross-Functional Leadership",
+        "Process Improvement"
+      ],
+
+      experience: [
+        {
+          role: "AVP – Retail Collection Support",
+          company: "Itqan, aligned to SNB Strategy",
+          dates: "End of 2025 – Present",
+          context: "Current position updated to reflect the shift under Itqan according to guidance and strategic alignment instructions.",
+          achievements: [
+            "Continues contributing to retail collection support priorities in alignment with SNB strategic direction.",
+            "Brings continuity of domain expertise in collection operations, dashboarding, governance visibility, and performance support.",
+            "Represents a mature operating profile suited for enterprise execution, business alignment, and executive-level accountability."
+          ]
+        },
+        {
+          role: "AVP – Retail Collection Support",
+          company: "Saudi National Bank (SNB), Jeddah",
+          dates: "May 2024 – End of 2025",
+          context: "Transformation and performance support role within retail collections.",
+          achievements: [
+            "Spearheaded automation of collection performance dashboards using DataMart and Power BI.",
+            "Led operational risk reviews to strengthen compliance discipline and reduce recovery gaps.",
+            "Supported business visibility, reporting structure, and operational control improvement within collection environments."
+          ]
+        },
+        {
+          role: "AVP – Clearance",
+          company: "Saudi National Bank (SNB)",
+          dates: "Jul 2022 – May 2024",
+          context: "Operational and automation leadership within clearance systems.",
+          achievements: [
+            "Directed RPA rollout initiatives across SAR/FC clearance systems including TCS and CORTEX.",
+            "Oversaw currency transaction quality control and escalation of business risk alerts.",
+            "Enhanced operating reliability through disciplined controls, process visibility, and execution follow-through."
+          ]
+        },
+        {
+          role: "AVP – Investigation & Inquiry Quality",
+          company: "Saudi National Bank (SNB)",
+          dates: "Apr 2021 – Jul 2022",
+          context: "Quality and fraud-related process strengthening.",
+          achievements: [
+            "Strengthened fraud detection support processes and SSS investigations quality handling.",
+            "Improved inquiry governance and case quality to support operational confidence and process integrity.",
+            "Contributed to better issue handling standards in highly sensitive investigation environments."
+          ]
+        },
+        {
+          role: "Operations Quality Unit Head",
+          company: "Samba Financial Group",
+          dates: "May 2016 – Apr 2021",
+          context: "Quality leadership across operational domains.",
+          achievements: [
+            "Directed quality improvements across Islamic, trade, and cash operations.",
+            "Aligned operational controls with RCSA, UCP 600, ISBP, and URDG 758 standards.",
+            "Built stronger quality frameworks and process consistency across specialized banking environments."
+          ]
+        },
+        {
+          role: "Project Manager – Corporate Sector Portfolio",
+          company: "National Commercial Bank (NCB)",
+          dates: "Jan 2012 – May 2016",
+          context: "Strategic project governance and portfolio execution.",
+          achievements: [
+            "Delivered IT project governance aligned with business strategic plans.",
+            "Supported execution discipline across project portfolio priorities and business-driven initiatives.",
+            "Bridged structured project controls with broader organizational strategy."
+          ]
+        },
+        {
+          role: "HR Services and Relations Officer",
+          company: "NCB",
+          dates: "Jan 2009 – Jan 2012",
+          context: "Reporting and process support in HR services.",
+          achievements: [
+            "Managed MIS reporting through COGNOS and digital document archiving initiatives.",
+            "Supported service quality, reporting reliability, and process organization.",
+            "Added structured reporting discipline inside support-function operations."
+          ]
+        },
+        {
+          role: "Retail Banking Sales Officer",
+          company: "NCB",
+          dates: "Apr 2006 – Jan 2009",
+          context: "Frontline performance and sales execution.",
+          achievements: [
+            "Boosted branch sales through scorecard-based incentive programs.",
+            "Built practical understanding of customer-facing banking performance drivers.",
+            "Developed strong commercial grounding that later strengthened operational leadership perspective."
+          ]
+        },
+        {
+          role: "Finance Account Auditor",
+          company: "Watani Trading",
+          dates: "Jan 2001 – Mar 2006",
+          context: "Audit and internal control foundation.",
+          achievements: [
+            "Led financial inventory audits and internal cost control reviews.",
+            "Developed analytical rigor in audit, compliance discipline, and financial review methods.",
+            "Established early-career control mindset that remained visible across later banking roles."
+          ]
+        },
+        {
+          role: "Manpower Coordinator",
+          company: "Saudi Binladin Group",
+          dates: "1998 – 2001",
+          context: "Early workforce coordination experience.",
+          achievements: [
+            "Managed staff allocation across high-demand projects.",
+            "Built operational coordination experience in fast-moving, resource-intensive environments.",
+            "Developed early exposure to execution pressure, logistics, and people deployment."
+          ]
+        }
+      ],
+
+      education: [
+        "PhD (Enrolled), Auckland College, Liverpool, UK",
+        "MBA, Mid Ocean University, UAE – 2024 | GPA: 4.88/5.0",
+        "Bachelor’s in Operation & Quality, King Abdulaziz University – 2009"
+      ],
+
+      certifications: [
+        "PMP",
+        "ISO 9001 / 21500",
+        "Six Sigma Green Belt",
+        "Financial Modeling",
+        "Risk Management",
+        "Business Analysis"
+      ],
+
+      technicalSkills: [
+        "N8N, ComfyUI AI – Workflow Designer (Python, JSON, JavaScript)",
+        "Power BI (Web, Desktop, Server)",
+        "RPA Tools",
+        "COGNOS",
+        "MS Office",
+        "Portfolio Management Tools",
+        "MIS Reporting",
+        "Dashboarding & DataMart Thinking",
+        "Process Improvement & Control Design"
+      ]
+    };
+
+    function setText(id, value){
+      const el = document.getElementById(id);
+      if(el) el.textContent = value;
+    }
+
+    function renderProfile(){
+      const p = profileData.personal;
+
+      setText("brandName", p.name);
+      setText("brandTitle", `${p.title} | ${p.targetGrade} Opportunity`);
+      setText("heroName", p.displayName);
+      setText("heroHeadline", profileData.hero.headline);
+      setText("heroHook", profileData.hero.hook);
+      setText("location", p.location);
+      setText("phone", p.phone);
+      setText("email", p.email);
+      setText("yearsExperience", p.yearsExperience);
+
+      const linkedin = document.getElementById("linkedin");
+      linkedin.href = p.linkedin;
+      linkedin.textContent = p.linkedin.replace("https://", "");
+
+      const networkAnchor = document.getElementById("networkLinkAnchor");
+      networkAnchor.href = "https://drive.google.com/file/d/1EnaZVlYSauPFaKvnByoH3vCTahWhHVFj/view?usp=sharing";
+
+      renderStats();
+      renderList("profileSummary", profileData.profileSummary);
+      renderChips("competencies", profileData.competencies);
+      renderExperience();
+      renderList("educationList", profileData.education);
+      renderList("certificationsList", profileData.certifications);
+      renderList("technicalSkillsList", profileData.technicalSkills);
+    }
+
+    function renderStats(){
+      const wrap = document.getElementById("statsContainer");
+      wrap.innerHTML = "";
+      profileData.overviewStats.forEach(item => {
+        const div = document.createElement("div");
+        div.className = "stat";
+        div.innerHTML = `
+          <div class="number">${item.number}</div>
+          <div class="label">${item.label}</div>
+        `;
+        wrap.appendChild(div);
+      });
+    }
+
+    function renderList(containerId, items){
+      const ul = document.getElementById(containerId);
+      ul.innerHTML = "";
+      items.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        ul.appendChild(li);
+      });
+    }
+
+    function renderChips(containerId, items){
+      const wrap = document.getElementById(containerId);
+      wrap.innerHTML = "";
+      items.forEach(item => {
+        const span = document.createElement("span");
+        span.className = "chip";
+        span.textContent = item;
+        wrap.appendChild(span);
+      });
+    }
+
+    function renderExperience(){
+      const wrap = document.getElementById("experienceTimeline");
+      wrap.innerHTML = "";
+      profileData.experience.forEach(job => {
+        const article = document.createElement("article");
+        article.className = "job";
+        article.innerHTML = `
+          <div class="job-head">
+            <div>
+              <h3>${job.role}</h3>
+              <div class="company">${job.company}</div>
+            </div>
+            <div class="date">${job.dates}</div>
+          </div>
+          <div class="context">${job.context}</div>
+          <ul class="achievement-list">
+            ${job.achievements.map(a => `<li>${a}</li>`).join("")}
+          </ul>
+        `;
+        wrap.appendChild(article);
+      });
+    }
+
+    function copyProfileLink(){
+      const text = "https://drorfli.github.io/CV";
+      navigator.clipboard.writeText(text)
+        .then(() => alert("Profile link copied:\n" + text))
+        .catch(() => alert("Copy this link manually:\n" + text));
+    }
+
+    function handleReveal(){
+      const observer = new IntersectionObserver((entries)=>{
+        entries.forEach(entry=>{
+          if(entry.isIntersecting){
+            entry.target.classList.add("visible");
+          }
+        });
+      }, {threshold:.12});
+
+      document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+    }
+
+    function handleTopButton(){
+      const topBtn = document.getElementById("topBtn");
+      window.addEventListener("scroll", ()=>{
+        if(window.scrollY > 500){
+          topBtn.classList.add("show");
+        } else {
+          topBtn.classList.remove("show");
+        }
+      });
+      topBtn.addEventListener("click", ()=>window.scrollTo({top:0, behavior:"smooth"}));
+    }
+
+    renderProfile();
+    handleReveal();
+    handleTopButton();
+  </script>
+</body>
+</html>
